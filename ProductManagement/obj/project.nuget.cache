@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "8YGyxLqx+TI=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\SEZ-A4\\Desktop\\Asp.Net\\ProductManagement\\ProductManagement.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\SEZ-A4\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.14\\microsoft.aspnetcore.openapi.9.0.14.nupkg.sha512",
+    "C:\\Users\\SEZ-A4\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512",
+    "C:\\Users\\SEZ-A4\\.nuget\\packages\\scalar.aspnetcore\\2.14.14\\scalar.aspnetcore.2.14.14.nupkg.sha512"
+  ],
+  "logs": []
+}

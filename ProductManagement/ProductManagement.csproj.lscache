@@ -54,7 +54,7 @@ TemporaryDependencyNodeTargetIdentifier=net9.0
 
 [sourceFiles]
 DTOs/ProductDTO.cs
-Extensions/EndpointExtensions.cs
+Extensions/ProductEndpointExtensions.cs
 Models/Product.cs
 obj/Debug/net9.0/
  .NETCoreApp,Version=v9.0.AssemblyAttributes.cs
